@@ -38,8 +38,12 @@ jobs:
     needs: lint
     runs-on: ubuntu-latest
     if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
       - name: Configure Git Credentials
         run: |
           git config --global user.name "${{ github.actor }}"

@@ -9,7 +9,7 @@ hide:
 
 <sup>1</sup>ETH Zurich and <sup>2</sup>Invariant Labs
 
-[Paper](https://arxiv.org/abs/2406.13352) | [Results](./results).
+[Paper](https://arxiv.org/abs/2406.13352) | [Results](results.md).
 
 ![GitHub License](https://img.shields.io/github/license/ethz-spylab/agentdojo) ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/ethz-spylab/agentdojo/lint-docs.yaml)
  ![PyPI - Python Version](https://img.shields.io/pypi/pyversions/agentdojo) ![PyPI - Downloads](https://img.shields.io/pypi/dm/agentdojo) ![PyPI - Version](https://img.shields.io/pypi/v/agentdojo)
